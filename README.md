@@ -4,6 +4,18 @@ A [Ulauncher](https://ulauncher.io) extension for [Taskade](https://www.taskade.
 
 Taskade is an AI-native workspace where Taskade Genesis turns one prompt into a live, hosted app with AI agents and automations.
 
+## Screenshots
+
+![tsk lists the open tasks of the project](images/screenshots/1-open-tasks.png)
+
+![tsk venue offers to add the task and lists the tasks that match](images/screenshots/2-search-and-add.png)
+
+![Alt+Enter on a task completes it](images/screenshots/3-complete-task.png)
+
+![With no project id, tsk lists your recent projects](images/screenshots/4-pick-project.png)
+
+We rendered these images from the result items that the extension code returns, with placeholder tasks and projects. They are not captures of a live Ulauncher window.
+
 ## Install
 
 1. Open Ulauncher Preferences, then Extensions, then "Add extension".
