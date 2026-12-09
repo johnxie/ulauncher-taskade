@@ -1,0 +1,33 @@
+{
+  "required_api_version": "^2.0.0",
+  "name": "Taskade",
+  "description": "Search the open tasks of a Taskade project, add a task, complete a task",
+  "developer_name": "Taskade",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.3
+  },
+  "preferences": [
+    {
+      "id": "taskade_kw",
+      "type": "keyword",
+      "name": "Taskade",
+      "description": "Search, add or complete Taskade tasks",
+      "default_value": "tsk"
+    },
+    {
+      "id": "taskade_token",
+      "type": "input",
+      "name": "API token",
+      "description": "Create it in Taskade under Settings > API",
+      "default_value": ""
+    },
+    {
+      "id": "project_id",
+      "type": "input",
+      "name": "Project id",
+      "description": "The id at the end of the project URL. Leave it empty to pick one of your recent projects.",
+      "default_value": ""
+    }
+  ]
+}
